@@ -25,3 +25,6 @@ As well as adding a door you can build inside and around the outside of the huts
 Destroying the hut will not destroy the foundations or anything you placed in or around it.<br>
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_07.png)
 ***
+
+If after that you still need help you can find me in the forums<br>
+- <https://forum.minetest.net/viewtopic.php?f=9&t=25444>
