@@ -14,7 +14,7 @@ You may need to create stairs if you haven't enabled 'Fly_Mode'.<br>
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_03.png)
 ***
 On the very top of the column place the hut you wish to display. Make sure you are facing the right direction.<br>
-![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_04.png)
+![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/images/MT_Village_Guide_04.png)
 ***
 You can now safely remove the scaffolding you placed to reach the top of the column. Be careful not to destroy the hut node.<br>
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_05.png)
