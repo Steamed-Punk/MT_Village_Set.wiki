@@ -4,11 +4,11 @@ This guide is in it's early stage and is subject to heavy changes!<br>
 **BE SURE YOU ARE IN CREATIVE MODE!**
 
 ***
-Start by creating foundations by placing the nodes of your choice to make your floor. Place 7 x 5 nodes.<br>
+Start by creating foundations by placing the nodes of your choice to make your floor. Place 7 x 5 nodes. Wood, stone anything you think would be the ideal floor for the hut you choose<br>
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_01.png)
 ***
-Then, on the very centre node (count 4 x 3 from sides) create a column as seen below <br>
-![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_02.png)
+Then, on the very centre node (count 4 x 3 from sides) place the hut you want as seen below <br>
+![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_03.png)
 ***
 As well as adding a door you can build inside and around the outside of the huts.<br>
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_06.png)
