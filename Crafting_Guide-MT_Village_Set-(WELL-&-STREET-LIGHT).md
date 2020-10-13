@@ -8,7 +8,7 @@ Start by placing two (2) blocks where you want your well. then place the well on
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_08.png)
 ***
 
-You can then remove the two block scafolding digging one deeper to add a water source.<br>
+You can then remove the two block scaffolding digging one deeper to add a water source.<br>
 ![](https://github.com/Steamed-Punk/Steamed-Punk.github.io/blob/master/images/MT_Village_Guide_09.png)
 ***
 
